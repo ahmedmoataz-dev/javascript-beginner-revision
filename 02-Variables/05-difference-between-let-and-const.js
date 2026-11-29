@@ -7,4 +7,4 @@ console.log(age);
 const city = "Cairo";
 console.log(city);
 
-// city = "Alexandria";
+city = "Alexandria";
